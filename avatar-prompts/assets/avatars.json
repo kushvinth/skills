@@ -1,0 +1,26 @@
+{
+  "characters": [
+    {
+      "id": "meena",
+      "name": "Meena S.",
+      "label": "STUDENT",
+      "description": "a 17-year-old South Indian schoolgirl with warm medium-brown skin, two long black braids tied with yellow ribbons, a centre parting, a small red bindi, tiny gold stud earrings, wearing a white school shirt with a green pinafore",
+      "expression": "calm confident expression",
+      "background": "peach #F6DCD3",
+      "states": ["idle", "talk", "blink", "thinking", "worried"],
+      "talkVariants": ["worried-talk"],
+      "ready": false
+    },
+    {
+      "id": "murugan",
+      "name": "Murugan",
+      "label": "SHOP OWNER",
+      "description": "a 45-year-old South Indian man with dark brown skin, short side-parted black hair, a thick black mustache, three white horizontal lines with a red dot on the forehead, wearing a blue checked shirt",
+      "expression": "warm friendly expression",
+      "background": "pale blue #D9E4F5",
+      "states": ["idle", "talk", "blink", "happy"],
+      "talkVariants": [],
+      "ready": false
+    }
+  ]
+}
